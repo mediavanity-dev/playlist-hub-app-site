@@ -25,7 +25,7 @@
 
     <h2>What is stored, and where</h2>
     <p>Each playlist's name, its songs (title, artist, the link you shared, and the music service it came from) and the "added by" name you choose are stored in Google Firebase (Cloud Firestore), so everyone with the playlist's link sees the same list. Anyone with the link can read the playlist; it can't be found any other way. The name you enter is whatever you type; it doesn't need to be your real name.</p>
-    <p>If you report a song, the report (the song's title, artist, "added by" name and the reason you chose) is stored so it can be reviewed. Reports can't be read from the app.</p>
+    <p>If you report a song, it's removed from the playlist, and the report (the song's title, artist, "added by" name and the reason you chose) is kept as a record. Reports can't be read from the app.</p>
     <p>On your phone, the app keeps your list of playlists, your name, the people you hid and the songs you reported, in the app's own storage (included in your device backups).</p>
 
     <h2>Searching and links</h2>
