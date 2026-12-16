@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mediavanity-dev.github.io/playlist-hub-app-site/sitemap.xml
